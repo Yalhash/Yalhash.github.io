@@ -14,7 +14,7 @@ Most content lives in data files, so you rarely need to touch HTML:
 | Project cards | `_data/projects.yml` (images go in `assets/images/`) |
 | Blog posts | `_posts/YYYY-MM-DD-title.md` |
 | Drafts (not published) | `_drafts/` |
-| Resume PDF | Not stored here — see below |
+| Resume PDF | Not stored here (see below) |
 
 The home page intro and About text are in `index.html`. Styles are in `assets/css/main.css`.
 

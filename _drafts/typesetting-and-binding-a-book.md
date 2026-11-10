@@ -10,7 +10,7 @@ Drafts in `_drafts/` are not published. To publish, move this file to `_posts/` 
 rename it with a date prefix, e.g. `_posts/2026-11-20-typesetting-and-binding-a-book.md`.
 Preview drafts locally with `bundle exec jekyll serve --drafts`.
 
-[Intro — set up the project in a paragraph or two.]
+[Intro: set up the project in a paragraph or two.]
 
 ## From scan to source
 

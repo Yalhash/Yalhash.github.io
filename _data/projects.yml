@@ -4,7 +4,7 @@
 # as a CSS object-position value: top, bottom, center, "center 30%", ...
 
 - name: BlockFund
-  dates: 2025 — now
+  dates: 2025 – now
   featured: true
   description: >-
     An Ethereum smart contract for decentralized crowdfunding. Backers can donate the
@@ -53,6 +53,6 @@
   image_alt: A scrambled image partway through being sorted
   description: >-
     Scrambles an image and renders a video of it being sorted back together with the
-    algorithm of your choice — inspired by the "sound of sorting" videos.
+    algorithm of your choice, inspired by the "sound of sorting" videos.
   tags: [Algorithms, Video]
   repo: https://github.com/Yalhash/sortingVisualizer

@@ -5,7 +5,7 @@ layout: default
   <div class="hero-text">
     <p class="eyebrow">Software Engineer · {{ site.location }}</p>
     <h1>{{ site.tagline }}</h1>
-    <p class="hero-intro">I'm a software engineer at Altera (formerly part of Intel), working on the compiler flow behind FPGA design tools — caching, runtime, memory, and concurrency.</p>
+    <p class="hero-intro">I'm a software engineer at Altera (formerly Intel PSG), working on the compiler flow behind FPGA design tools: user design entry features, caching, memory, runtime, performance, and concurrency.</p>
     <div class="button-row">
       <a class="btn btn-dark" href="{{ site.resume | relative_url }}">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -24,7 +24,7 @@ layout: default
     <div class="about-text">
       <h2>About</h2>
       <p>I studied Computer Science at McMaster University, graduating Summa Cum Laude in 2023. At Altera, most of my work sits where performance meets correctness: faster compiles through caching and parallelism, lower memory use on large designs, and sturdier concurrency underneath.</p>
-      <p>Outside work I like building things end to end — robots, scrapers, smart contracts — and reading classic literature. I also enjoy sports and music, and lately I've been typesetting and hand-binding books.</p>
+      <p>Outside work I like building things end to end (robots, scrapers, smart contracts) and reading classic literature. I also enjoy sports and music, and lately I've been typesetting and hand-binding books.</p>
     </div>
     <aside class="card now" aria-labelledby="now-heading">
       <p class="eyebrow" id="now-heading">Now</p>
@@ -57,7 +57,7 @@ layout: default
     <a class="card explore-card" href="{{ '/projects/' | relative_url }}">
       <span class="eyebrow">02</span>
       <span class="explore-title">Projects</span>
-      <span class="explore-text">{% if featured %}Featured: {{ featured.name }} — {{ featured.description | truncatewords: 12 }}{% else %}Things I've built outside of work.{% endif %}</span>
+      <span class="explore-text">{% if featured %}Featured: {{ featured.name }}. {{ featured.description | truncatewords: 12 }}{% else %}Things I've built outside of work.{% endif %}</span>
       <span class="explore-cta">View projects →</span>
     </a>
     <a class="card explore-card" href="{{ '/writing/' | relative_url }}">
